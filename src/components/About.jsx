@@ -55,7 +55,7 @@ export default function About() {
               <div className="grid sm:grid-cols-2 gap-4">
                 <div className="neu-flat rounded-xl pl-4 py-4 border-l-4 border-gold">
                   <p className="text-sm text-gray-500">Head Office</p>
-                  <p className="font-medium text-navy">25 Ekololu Street, Surulere, Lagos</p>
+                  <p className="font-medium text-navy">New Horizon 2 Estate Elegusi, Lekki phase 1</p>
                 </div>
                 <div className="neu-flat rounded-xl pl-4 py-4 border-l-4 border-gold">
                   <p className="text-sm text-gray-500">Branch Office</p>

@@ -28,7 +28,7 @@ export default function Footer() {
         </div>
         <div className="mt-8 pt-8 border-t border-white/10 text-center text-white/60 text-sm">
           <p>© 2024 Four Quest Services Limited. All Rights Reserved.</p>
-          <p className="mt-2">Head Office: 25 Ekololu Street, Surulere, Lagos | Branch: 3 Dep Street, Maitama, Abuja</p>
+          <p className="mt-2">Head Office: New Horizon 2 Estate Elegusi, Lekki phase 1 | Branch: 3 Dep Street, Maitama, Abuja</p>
           <p className="mt-1">08033219289 | 08050596103</p>
         </div>
       </div>

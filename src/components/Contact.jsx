@@ -39,7 +39,7 @@ export default function Contact() {
                 </div>
                 <div>
                   <h3 className="font-semibold text-navy mb-1">Head Office</h3>
-                  <p className="text-gray-600">25 Ekololu Street, Surulere, Lagos</p>
+                  <p className="text-gray-600">New Horizon 2 Estate Elegusi, Lekki phase 1</p>
                 </div>
               </div>
               <div className="flex items-start gap-4">
