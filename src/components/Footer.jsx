@@ -30,6 +30,9 @@ export default function Footer() {
           <p>© 2024 Four Quest Services Limited. All Rights Reserved.</p>
           <p className="mt-2">Head Office: New Horizon 2 Estate Elegusi, Lekki phase 1 | Branch: 3 Dep Street, Maitama, Abuja</p>
           <p className="mt-1">08033219289 | 08050596103</p>
+          <p className="mt-4 text-white/50">
+            BUILT BY <span className="font-bold text-white/70">IJEOMA MBAJIAKU</span>
+          </p>
         </div>
       </div>
     </footer>
